@@ -7,6 +7,8 @@
   - /Users/自分のpc名
 - /Users/自分のpc名/.zshrc または /Users/自分のpc名/.bashrc の最後の行に↓を追加
   - export PATH=$HOME/swanky/bin:$PATH
+  - .zshrc, .bashrcは不可視ファイルなので、見つからない場合は「mac 不可視ファイル 表示」で検索してみてください
+    - https://pc-karuma.net/mac-shotcut-key-show-hidden-files/
 - ターミナルで↓を実行する
   - /Users/自分のpc名/swanky/bin/node
   - 確認ダイアログがでてくる場合があるので開くを選択
